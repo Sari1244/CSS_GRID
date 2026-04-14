@@ -1,0 +1,58 @@
+.contenedor{
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 0;
+    display: grid; /*Divimos la pantalla en columnas*/
+    grid-template-columns: 3fr 1fr; /*Creamos dos columnas de una fracción cada una*/
+    gap: 20px;
+}
+.contenedor-conciertos{
+    display: grid;
+    grid-template-columns: repeat(3,1fr); /*Crear 3 columnas del tamaño de una fracción*/
+    gap: 20px;
+}
+.banner{
+    border-radius: 10px;
+    text-align: center;
+    padding: 20px;
+    background-size: cover; /*Investigar*/
+    background-position: center center;
+    display: grid;
+    grid-template-rows: auto auto auto;
+    
+}
+.banner li{
+    list-style: none;
+}
+.card{
+    border-radius: 10px;
+    min-height: 200px;
+    font-weight: bold;
+
+    position: relative;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center center;
+    /*Esto obliga a las cards a lograr un tamaño del 33.33% pero no es tan manejable*/
+    width: 33.33% -20px; /*Esto es valido pero no conviene porque contradice al flex*/
+}
+.card .textos{
+    height: 100%; /*Debe ser del 100% del contenedor para que los elementos ten*/
+    /*display: grid;
+    grid-temmplate-rows: 1fr auto; */
+    /*Es mejor flex para acomodar los elementos de la card dentro del marco*/
+    display: flex; 
+    flex-direction: column; 
+    justify-content: space-between; 
+
+}
+.boton{
+    background-color: yellow;
+    border-radius: 40px;
+    padding: 0;
+}
+
+
+
+
